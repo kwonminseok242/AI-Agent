@@ -90,12 +90,22 @@ python "01_The Basics of LLM APIs/01_OpenAI_Chat Completion API Example.py"
 ```
 
 ## 🗺️ Roadmap
+Following the structure of the book, from fundamentals to full agent systems.
+### Part 1 · LLMs & LangChain
+- [x] **Ch. 1** · LLM API Basics (OpenAI, Anthropic) 🔄 *in progress*
+- [ ] **Ch. 2** · Building a Chatbot with LLM APIs
+- [ ] **Ch. 3** · Core Concepts of LangChain
+### Part 2 · Building AI Agents
+- [ ] **Ch. 4** · OpenAI Agents SDK
+- [ ] **Ch. 5** · Google ADK
+- [ ] **Ch. 6** · LangGraph
+### Part 3 · Agent Protocols
+- [ ] **Ch. 7** · Anthropic MCP
+- [ ] **Ch. 8** · Google A2A
+### Part 4 · Advanced Projects
+- [ ] **Ch. 9** · Multi-Agent News Collection & Summarization System
+- [ ] **Ch. 10** · Advanced Agent with LangGraph and MCP
 
-- [x] LLM API basics (OpenAI, Anthropic)
-- [ ] Streaming responses
-- [ ] Tool use and function calling
-- [ ] Retrieval-augmented generation (RAG)
-- [ ] Building a multi-step agent
 
 ## 📝 Notes
 
