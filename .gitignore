@@ -7,6 +7,7 @@
 # 파이썬 캐시
 __pycache__/
 *.pyc
+.python-version
 
 # 참고용 외부 코드
 yozm-ai-agent-main/
